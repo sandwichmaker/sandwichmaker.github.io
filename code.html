@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Code — Sameer Agarwal</title>
+  <meta name="description" content="Software and research toolboxes by Sameer Agarwal, including Ceres Solver.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <a class="site-name" href="index.html">Sameer Agarwal</a>
+      <nav aria-label="Primary">
+        <a href="papers.html">Papers</a>
+        <a href="code.html" aria-current="page">Code</a>
+        <a href="cv.pdf">CV</a>
+      </nav>
+    </header>
+
+    <h1>Code</h1>
+
+    <section class="code-entry" id="ceres-solver">
+      <h2>Ceres Solver</h2>
+      <p>
+        <a href="http://ceres-solver.org/">Ceres Solver</a> is a BSD-licensed,
+        general-purpose C++ library for modeling and solving large nonlinear
+        least squares and general unconstrained optimization problems, with
+        extensive support for bundle adjustment. It provides automatic, numeric,
+        and analytic differentiation, manifolds, robust loss functions,
+        multithreaded evaluation, and dense, sparse, and iterative Schur linear
+        solvers.
+      </p>
+      <p>
+        <a href="http://ceres-solver.org/">website</a> &middot;
+        <a href="https://github.com/ceres-solver/ceres-solver">github</a> &middot;
+        <a href="https://groups.google.com/g/ceres-solver">mailing list</a>
+      </p>
+    </section>
+
+    <section class="code-entry" id="bbtoolbox">
+      <h2>Practical Global Optimization for Multiple View Geometry <span class="code-version">v1.0</span></h2>
+      <p>
+        Implements the branch-and-bound algorithms from Fredrik Kahl, Sameer
+        Agarwal, Manmohan Chandraker, David Kriegman, and Serge Belongie,
+        <em>Practical Global Optimization for Multiview Geometry</em>, IJCV
+        79(3):271–284, 2008. Usage examples for triangulation and resectioning
+        are in <code>example_tri.m</code> and <code>example_res.m</code>.
+        Requires SeDuMi.
+      </p>
+      <p>
+        <a href="files/code/bbtoolbox-1.0.tgz">tgz</a> &middot;
+        <a href="files/papers/kahl-agarwal-etal-ijcv-07.pdf">pdf</a>
+      </p>
+      <p class="code-history">2007-12-20: Version 1.0 (initial release).</p>
+    </section>
+
+    <section class="code-entry" id="nmds">
+      <h2>Generalized Non-metric Multidimensional Scaling <span class="code-version">v1.0</span></h2>
+      <p>
+        Implements the algorithm from Sameer Agarwal, Josh Wills, Lawrence
+        Cayton, Gert Lanckriet, David Kriegman, and Serge Belongie,
+        <em>Generalized Non-metric Multidimensional Scaling</em>, AISTATS 2007.
+        Includes <code>example.m</code> comparing NMDS with classical MDS on the
+        10-cities dataset. Requires SeDuMi.
+      </p>
+      <p>
+        <a href="files/code/nmds-1.0.tgz">tgz</a> &middot;
+        <a href="files/papers/nmds.pdf">pdf</a>
+      </p>
+      <p class="code-history">2007-12-20: Version 1.0 (initial release).</p>
+    </section>
+
+    <section class="code-entry" id="stratify">
+      <h2>Structured Importance Sampling of Environment Maps <span class="code-version">v1.0</span></h2>
+      <p>
+        Implements the algorithm from Sameer Agarwal, Ravi Ramamoorthi, Serge
+        Belongie, and Henrik Wann Jensen, <em>Structured Importance Sampling of
+        Environment Maps</em>, SIGGRAPH 2003. Builds with SCons to produce
+        <code>./bin/stratify</code>, taking angular-UV RGB <code>.float</code>
+        environment maps (convertible from <code>.hdr</code> using Radiance
+        <code>pvalue</code>).
+      </p>
+      <p>
+        <a href="files/code/stratify-1.0.tgz">tgz</a> &middot;
+        <a href="files/papers/importance.pdf">pdf</a> &middot;
+        <a href="files/papers/structured_importance.avi">avi</a>
+      </p>
+    </section>
+
+    <section class="code-entry" id="spline">
+      <h2>Spline Fitting Toolbox <span class="code-version">v0.11</span></h2>
+      <p>
+        One-dimensional cubic splines and two-dimensional thin-plate splines
+        with and without derivative sampling, with demo scripts for both. Based
+        on Jan Kybic's variational reconstruction formulation.
+      </p>
+      <p><a href="files/code/spline-0.11.tgz">tgz</a></p>
+      <p class="code-history">
+        2005-09-13: Version 0.11 (small bugfix in <code>tpsk.m</code> due to Derek Johnson).<br>
+        2002-08-10: Version 0.1 (initial release).
+      </p>
+    </section>
+
+    <section class="code-entry" id="spectral">
+      <h2>Spectral Clustering Toolbox <span class="code-version">v0.2</span></h2>
+      <p>
+        MATLAB implementations of Normalized Cut (Shi &amp; Malik), the
+        Nystr&ouml;m approximation (Fowlkes et al.), and multiway eigenspace
+        k-means clustering (Ng, Jordan &amp; Weiss).
+      </p>
+      <p><a href="files/code/spectral-0.2.tgz">tgz</a></p>
+      <p class="code-history">
+        2002-07-24: Version 0.2 (added color and proximity image segmentation).<br>
+        2002-07-10: Version 0.1 (initial release).
+      </p>
+    </section>
+  </main>
+</body>
+</html>
