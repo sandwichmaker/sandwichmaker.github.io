@@ -135,58 +135,6 @@ code {
   font-weight: 500;
 }
 
-/* Papers */
-
-.year-group {
-  margin-top: 1.75rem;
-}
-
-.year {
-  font-size: 0.9rem;
-  font-weight: 600;
-  font-variant-numeric: tabular-nums;
-  color: #57606a;
-  margin: 0 0 0.75rem;
-  padding-bottom: 0.3rem;
-  border-bottom: 1px solid #eef1f4;
-}
-
-.papers {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.papers li {
-  margin-bottom: 1.15rem;
-}
-
-.papers li:last-child {
-  margin-bottom: 0;
-}
-
-.paper-title {
-  font-weight: 600;
-  color: #1f2328;
-}
-
-.paper-links {
-  font-size: 0.88rem;
-  color: #8c959f;
-  white-space: nowrap;
-}
-
-.paper-meta {
-  color: #57606a;
-  font-size: 0.95rem;
-}
-
-.paper-note {
-  color: #57606a;
-  font-style: italic;
-  font-size: 0.92rem;
-}
-
 /* Code */
 
 .code-entry {
